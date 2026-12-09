@@ -1,0 +1,89 @@
+{
+  "kind": "local_evaluation_not_official_validator",
+  "arguments": {
+    "agent_a": "/workspace/scratch/1290f98a0015/gbc063-dupla/arena-Gustavo",
+    "weights_a": "/workspace/scratch/1290f98a0015/tg-training-check/best.pt",
+    "agent_b": null,
+    "weights_b": null,
+    "opponent": "random",
+    "seeds": 2,
+    "seed_start": 30000,
+    "max_steps": 800,
+    "only_blue": false,
+    "action_timeout": 2.0,
+    "match_timeout": 300.0,
+    "replays": "/workspace/scratch/1290f98a0015/tg-check-replays",
+    "out": "/workspace/scratch/1290f98a0015/tg-check-random.json"
+  },
+  "agent_a_sha256": "8a294e058e9601d65a638d2c713a409c988f49e66b2512a9ce66c90e67df4d6c",
+  "weights_a_sha256": "0e9c5b796b63c253c1f5b86bd4f6a4029c827196fa40bef619cb16a28933103f",
+  "agent_b_sha256": null,
+  "weights_b_sha256": null,
+  "summary": {
+    "matches": 4,
+    "wins": 4,
+    "draws": 0,
+    "losses": 0,
+    "win_rate": 1.0,
+    "points_per_match": 3.0,
+    "mean_margin": 713.75
+  },
+  "matches": [
+    {
+      "seed": 30000,
+      "side_a": "azul",
+      "result_a": "vitoria",
+      "score_a": 772,
+      "score_b": 271,
+      "margin_a": 501,
+      "world_steps": 800,
+      "reason": "tempo",
+      "seconds": 1.351,
+      "max_action_ms_a": 14.567,
+      "max_action_ms_b": 0.0,
+      "replay": "/workspace/scratch/1290f98a0015/tg-check-replays/seed30000_aazul.npz"
+    },
+    {
+      "seed": 30000,
+      "side_a": "vermelho",
+      "result_a": "vitoria",
+      "score_a": 957,
+      "score_b": 0,
+      "margin_a": 957,
+      "world_steps": 800,
+      "reason": "tempo",
+      "seconds": 1.238,
+      "max_action_ms_a": 2.738,
+      "max_action_ms_b": 0.0,
+      "replay": "/workspace/scratch/1290f98a0015/tg-check-replays/seed30000_avermelho.npz"
+    },
+    {
+      "seed": 30001,
+      "side_a": "azul",
+      "result_a": "vitoria",
+      "score_a": 491,
+      "score_b": 48,
+      "margin_a": 443,
+      "world_steps": 800,
+      "reason": "tempo",
+      "seconds": 1.22,
+      "max_action_ms_a": 12.88,
+      "max_action_ms_b": 0.0,
+      "replay": "/workspace/scratch/1290f98a0015/tg-check-replays/seed30001_aazul.npz"
+    },
+    {
+      "seed": 30001,
+      "side_a": "vermelho",
+      "result_a": "vitoria",
+      "score_a": 954,
+      "score_b": 0,
+      "margin_a": 954,
+      "world_steps": 767,
+      "reason": "torres",
+      "seconds": 1.228,
+      "max_action_ms_a": 2.318,
+      "max_action_ms_b": 0.0,
+      "replay": "/workspace/scratch/1290f98a0015/tg-check-replays/seed30001_avermelho.npz"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "time": "NOME DO TIME",
+  "integrantes": [
+    {
+      "nome": "Gustavo Marques Oliveira",
+      "matricula": ""
+    },
+    {
+      "nome": "",
+      "matricula": ""
+    }
+  ],
+  "alteracoes": "agent.py: substituímos a média espacial e a camada linear por CNN 2D para os 16 canais espaciais, MLP para os 25 escalares e cabeças de política (81 ações) e valor. train.py: substituímos REINFORCE sem baseline por PPO com clipping, GAE, normalização de vantagens, bônus de entropia, clipping de gradiente e limite de KL; adicionamos retomada e seleção de checkpoints por validação em seeds separadas e lados alternados. Recompensa padrão, motor tankgrid, regras, versões, play.py e submit.py preservados. Ferramentas locais comparam os agentes sem atualizar pesos. Os resultados finais serão registrados após o treinamento e os testes."
+}

@@ -1,0 +1,5 @@
+seed,side_a,result_a,score_a,score_b,margin_a,world_steps,reason,seconds,max_action_ms_a,max_action_ms_b,replay
+30000,azul,vitoria,772,271,501,800,tempo,1.351,14.567,0.0,/workspace/scratch/1290f98a0015/tg-check-replays/seed30000_aazul.npz
+30000,vermelho,vitoria,957,0,957,800,tempo,1.238,2.738,0.0,/workspace/scratch/1290f98a0015/tg-check-replays/seed30000_avermelho.npz
+30001,azul,vitoria,491,48,443,800,tempo,1.22,12.88,0.0,/workspace/scratch/1290f98a0015/tg-check-replays/seed30001_aazul.npz
+30001,vermelho,vitoria,954,0,954,767,torres,1.228,2.318,0.0,/workspace/scratch/1290f98a0015/tg-check-replays/seed30001_avermelho.npz

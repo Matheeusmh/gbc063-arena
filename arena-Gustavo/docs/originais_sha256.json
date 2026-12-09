@@ -1,0 +1,18 @@
+{
+  "README.md": "e8050edc5d35250414e270d0e4f39dc2cd683911bf3b0c09f95b5f48fdfffd8e",
+  "RULES.md": "e548f176771ec2e9edb165bca5d6957f842704b5be378134d85e1da6f57cdc45",
+  "requirements.txt": "25470eb435047c69477f1ae9575ab743c240f176c7abba9aaa16723aea860806",
+  "versions.json": "e502eb6babe6b0c4cbc4eaae451ad307cd4259680f0f8fb9e8c785bf8627c98e",
+  "submit.py": "a2b26246f052543808117aae3455bc05f4d2deb937fdecf088994c385089adde",
+  "play.py": "d696ba41fed76f242191d8c4523289416fc65ae97a87c749dae292203f005667",
+  "tankgrid/__init__.py": "b7d10441a7cc1519951762667f054fec051eb90f6349110828ceec97d8d0a67c",
+  "tankgrid/agents.py": "7699a6ec49d4edd3926ac36f701f045ec68ff465458430855c007816a6df0a19",
+  "tankgrid/board.py": "016f8816b37b6d89f065a6a59bd55095cee577cf23cbc48e11ae1af235a21d7a",
+  "tankgrid/classes.py": "5f0a6725f1c0411443639000d626a463c9dba5afa5feb027aad4db27becbea5d",
+  "tankgrid/config.py": "9388dc9ca90455667daf586c732a3bc4979c13c0efc41394acca8175eef5d47d",
+  "tankgrid/env.py": "e56716500b8a52f06798a3e8989fbf25a998ac021d668149282fd8a0d5dd2a97",
+  "tankgrid/game.py": "8686db507d54ad6fe61f7c3c272ba152bb019e27f027c371d039859ad6bf0792",
+  "tankgrid/observations.py": "2fe35eb399f4f88a6253714f9c17259ef4cfa536c4aa1b1c2dd4443702654f5c",
+  "tankgrid/renderer.py": "6ad89cd18b67b73090634c0c1f7529592c775e115c947df3de24e54315b41dfd",
+  "tankgrid/replay.py": "a82bc1353909b21ab39d666cea34cac847e7968048a18e81efd67158d880d5f6"
+}
