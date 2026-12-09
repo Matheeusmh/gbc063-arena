@@ -1,0 +1,10 @@
+{
+  "time": "IronStriker",
+  "integrantes": [
+    {
+      "nome": "Matheus Henrique de Andrade Pires",
+      "matricula": "12411BCC061"
+    }
+  ],
+  "alteracoes": "agent.py: substituído o modelo mínimo (média espacial + linear) pela rede PolicyNet Actor-Critic multi-escala (ResNet 2D + FiLM + pooling direcional nos 8 raios). A rede separa os 16 canais espaciais (15x15) dos 25 escalares, injeta 4 planos geométricos fixos (coordenadas normalizadas, distância de Chebyshev e máscara das 8 linhas de tiro), processa o grid em múltiplas escalas (15x15 -> 7x7 -> 3x3) moduladas por FiLM a partir dos escalares, e combina cabeças direcionais fatoradas de movimento (9) e tiro (9) com uma cabeça conjunta (9x9) para os 81 logits, usando amostragem com temperatura 0.50 em Agent.act. train.py: substituído REINFORCE sem baseline por PPO (Proximal Policy Optimization) com GAE por tanque em passo do mundo, ambientes vetorizados via multiprocessing, recompensa moldada (placar, captura/domínio de torres, XP, dano, abates, penalidade de morte/colisão em muro e PBRS individual de torres), currículo progressivo contra random/idle/variantes do heuristic, pool de self-play e avaliação periódica em lote salvando o melhor checkpoint."
+}
