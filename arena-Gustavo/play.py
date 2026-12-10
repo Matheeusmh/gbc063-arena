@@ -25,7 +25,7 @@ def parse_args(argv=None):
     parser = argparse.ArgumentParser(
         description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--weights", default="checkpoints/policy.pt")
+    parser.add_argument("--weights", default="cantidato_gustavo/policy.pt")
     parser.add_argument("--opponent", choices=("heuristic", "random", "idle"),
                         default="heuristic")
     parser.add_argument("--seed", type=int, default=0)
