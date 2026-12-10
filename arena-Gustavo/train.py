@@ -36,7 +36,13 @@ def atomic_save(payload, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
     torch.save(payload, temporary)
-    temporary.replace(path)
+    for i in range(15):
+        try:
+            temporary.replace(path)
+            break
+        except PermissionError:
+            if i == 14: raise
+            time.sleep(0.2)
 
 
 def append_csv(path, row):
